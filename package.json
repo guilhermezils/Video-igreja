@@ -1,0 +1,31 @@
+{
+  "name": "video-igreja",
+  "version": "1.0.0",
+  "description": "Web Design Showcase Video Creator - powered by Remotion",
+  "scripts": {
+    "dev": "npx remotion studio src/index.ts",
+    "build": "npx remotion render src/index.ts",
+    "build:reel": "npx remotion render src/index.ts WebShowcaseReel --codec h264",
+    "build:post": "npx remotion render src/index.ts WebShowcasePost --codec h264",
+    "build:landscape": "npx remotion render src/index.ts WebShowcaseLandscape --codec h264",
+    "build:all": "npm run build:reel && npm run build:post && npm run build:landscape",
+    "build:gif": "npx remotion render src/index.ts WebShowcasePost --codec gif --every-nth-frame 2"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@remotion/cli": "^4.0.422",
+    "@remotion/player": "^4.0.422",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.422"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config": "^4.0.422",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
